@@ -113,16 +113,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Veqen Agentic Access](https://apis.io/agentic-access/veqen-app-com/veqen-app-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (42)
 
 The data models the API reads and writes.
 
+- [Access](https://apis.io/schemas/veqen-app-com/veqen-app-com-access/)
 - [Action](https://apis.io/schemas/veqen-app-com/veqen-app-com-action/)
 - [Agreement](https://apis.io/schemas/veqen-app-com/veqen-app-com-agreement/)
+- [Answer](https://apis.io/schemas/veqen-app-com/veqen-app-com-answer/)
+- [Checkout](https://apis.io/schemas/veqen-app-com/veqen-app-com-checkout/)
+- [ClaimUpdate](https://apis.io/schemas/veqen-app-com/veqen-app-com-claim-update/)
+- [Confirm](https://apis.io/schemas/veqen-app-com/veqen-app-com-confirm/)
+- [Contract](https://apis.io/schemas/veqen-app-com/veqen-app-com-contract/)
+- [Credentials](https://apis.io/schemas/veqen-app-com/veqen-app-com-credentials/)
+- [Description](https://apis.io/schemas/veqen-app-com/veqen-app-com-description/)
+- [Destination](https://apis.io/schemas/veqen-app-com/veqen-app-com-destination/)
+- [Domains](https://apis.io/schemas/veqen-app-com/veqen-app-com-domains/)
+- [Interval](https://apis.io/schemas/veqen-app-com/veqen-app-com-interval/)
+- [Invitation](https://apis.io/schemas/veqen-app-com/veqen-app-com-invitation/)
+- [KeyOwner](https://apis.io/schemas/veqen-app-com/veqen-app-com-key-owner/)
+- [KeyShutOff](https://apis.io/schemas/veqen-app-com/veqen-app-com-key-shut-off/)
 - [Mandate](https://apis.io/schemas/veqen-app-com/veqen-app-com-mandate/)
+- [Match](https://apis.io/schemas/veqen-app-com/veqen-app-com-match/)
+- [MoreLimit](https://apis.io/schemas/veqen-app-com/veqen-app-com-more-limit/)
+- [NewBill](https://apis.io/schemas/veqen-app-com/veqen-app-com-new-bill/)
 - [NewBudget](https://apis.io/schemas/veqen-app-com/veqen-app-com-new-budget/)
-- [NewPrice](https://apis.io/schemas/veqen-app-com/veqen-app-com-new-price/)
-- [Verify](https://apis.io/schemas/veqen-app-com/veqen-app-com-verify/)
+- [NewCredits](https://apis.io/schemas/veqen-app-com/veqen-app-com-new-credits/)
+- [NewInvitation](https://apis.io/schemas/veqen-app-com/veqen-app-com-new-invitation/)
+- [NewKey](https://apis.io/schemas/veqen-app-com/veqen-app-com-new-key/)
+- [NewOrganization](https://apis.io/schemas/veqen-app-com/veqen-app-com-new-organization/)
+- …and 17 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -182,23 +202,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 71.9** — exemplar · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 68.9** — exemplar · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 81.7 |
-| Contract quality | 62.9 |
-| Contract governance | 79.1 |
-| Operational transparency | 68.6 |
-| Developer ergonomics | 69.1 |
-| Access clarity | 65.5 |
+| Contract quality | 66.2 |
+| Contract governance | 35.6 |
+| Operational transparency | 71.4 |
+| Developer ergonomics | 71.5 |
+| Access clarity | 68.1 |
 
-**Agent readiness 54.3** — agent-ready (gated down from agent-native)
+**Agent readiness 49.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
